@@ -1,5 +1,7 @@
 # 01 - Architecture
 
+   https://nifi.apache.org/docs/nifi-docs/html/administration-guide.html#why-cluster
+   
 ## Purpose
 
 Define the deployment architecture before installing Apache NiFi. Choose standalone for a small/simple workload or a cluster when availability and horizontal capacity are required.
